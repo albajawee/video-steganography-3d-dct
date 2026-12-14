@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# test sequences (download with scripts/download_dataset.py)
+dataset/*.y4m
+dataset/*.part
+
+# generated videos (the demo and the dashboard recreate them)
+*.avi
+*.mkv
+*.mp4
+*.mov
+*.webm
+
+# local settings
+.streamlit/secrets.toml
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

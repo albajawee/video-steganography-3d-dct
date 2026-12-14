@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Video Steganography in the 3D-DCT Domain with Key-Dithered QIM"
+type: software
+license: MIT
+authors:
+  - family-names: Albajawee
+    given-names: Mohammed
+  - family-names: Rashid
+    given-names: Omar Fitian
+keywords:
+  - video steganography
+  - 3D-DCT
+  - quantization index modulation
+  - information hiding
+preferred-citation:
+  type: unpublished
+  title: "Where in Time Should a Secret Hide? Blind Video Steganography in the 3D-DCT Domain with Key-Dithered QIM: Temporal-Frequency Analysis and a Reproducible Benchmark"
+  authors:
+    - family-names: Albajawee
+      given-names: Mohammed
+    - family-names: Rashid
+      given-names: Omar Fitian
+  year: 2026
+  notes: "Manuscript"
